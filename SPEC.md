@@ -4,9 +4,9 @@
 **ID**: D11
 **Form**: alpha-research, replication-form
 **Anchor**: Berkin, A. & Wang, C. (2026 Spring) "The Incredible Structural Alpha" *Journal of Beta Investment Strategies* (PMR / IIJ) Vol 17 Issue 1 p36
-**Repo target**: `D:/vscode/us_structural_alpha_construction_xs/`
-**Pre-bootstrap review SoT**: `D:/vscode/meta-harness/audits/2026-06-08-D11-berkin-wang-bootstrap-review.md`
-**Autopilot prompt SoT**: `D:/vscode/meta-harness/audits/2026-06-08-D11-autopilot-prompt.txt`
+**Repo target**: `<internal>/us_structural_alpha_construction_xs/`
+**Pre-bootstrap review SoT**: `<internal>/meta-harness/audits/2026-06-08-D11-berkin-wang-bootstrap-review.md`
+**Autopilot prompt SoT**: `<internal>/meta-harness/audits/2026-06-08-D11-autopilot-prompt.txt`
 
 ## §0 Mission + Metadata
 
@@ -19,7 +19,7 @@ Alpha-research, replication-form, single LIVE-sleeve deliverable. Optional paper
 ### §0.3 HARD KILL gates (D11-11 typed sub-gates, graduated 3-tier per `templates/reference-validation-checklist.md` §4.18)
 
 - **D11-11(a) Lock F + data path**: `bash scripts/audit-pipeline-determinism.sh` clean + WRDS dump §B path crsp_a_stock.dsf_v2 + comp_na_daily_all.funda present + Lock F §8 grep zero anti-pattern. **Binary** (clean / fire).
-  - WRDS = E:/wrds-data-courier/output/dump/ local files ONLY (no wrds.Connection per Rule 6); LLM = $0 (no LLM step Phase 0 per Rule 6).
+  - WRDS = <wrds-dump>/output/dump/ local files ONLY (no wrds.Connection per Rule 6); LLM = $0 (no LLM step Phase 0 per Rule 6).
   - External-data §B classification: anchor uses CRSP+Compustat (WRDS-subscribed); our path = WRDS dump §B same-tier (Rule 12 SAME-CLASS, no substitute required).
   - External-API reachability: N/A (no external web call Phase 0; Rule 7 N/A).
 - **D11-11(b) Bonferroni-12 ≥ 3/12 cells |t| > 2.78**:
@@ -155,8 +155,8 @@ Lock C pre-reg cells:
 Per `templates/launch-bootstrap-protocol.md` Rule 11:
 - `.claude/settings.json` = `templates/external-repo-claude-settings.template.json` drop-in copy
 - `.claude/hooks/asof-drift-check.py` = `templates/asof-drift-check-hook.py` copy
-- `_vendored/asof.py` + `_vendored/asof_manifest/` via `python scripts/asof-vendored/sync.py D:/vscode/us_structural_alpha_construction_xs`
-- `CLAUDE.md` Source-of-truth line: `D:/vscode/meta-harness/audits/2026-06-08-D11-autopilot-prompt.txt`
+- `_vendored/asof.py` + `_vendored/asof_manifest/` via `python scripts/asof-vendored/sync.py <internal>/us_structural_alpha_construction_xs`
+- `CLAUDE.md` Source-of-truth line: `<internal>/meta-harness/audits/2026-06-08-D11-autopilot-prompt.txt`
 - External audits/ = redirect stub only
 
 ## §9 Estimated Phase 0 duration + cost

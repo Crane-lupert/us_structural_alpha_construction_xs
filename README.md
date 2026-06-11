@@ -8,7 +8,7 @@ Phase 0 entry — bootstrapped 2026-06-08. LAUNCH-with-tag (Rule 9 P(fail) 30-40
 
 ## Quick links
 
-- SoT (governance + autopilot): `D:/vscode/meta-harness/audits/2026-06-08-D11-*.md`
+- SoT (governance + autopilot): `<internal>/meta-harness/audits/2026-06-08-D11-*.md`
 - Spec: [`SPEC.md`](SPEC.md)
 - CLAUDE.md: [`CLAUDE.md`](CLAUDE.md)
 

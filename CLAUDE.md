@@ -9,9 +9,9 @@
 
 ## Source-of-truth pointers
 
-- **Pre-bootstrap review (THE SoT)**: `D:/vscode/meta-harness/audits/2026-06-08-D11-berkin-wang-bootstrap-review.md`
-- **Autopilot prompt SoT**: `D:/vscode/meta-harness/audits/2026-06-08-D11-autopilot-prompt.txt`
-- **Launch SPEC SoT**: `D:/vscode/meta-harness/audits/2026-06-08-D11-launch-spec.md`
+- **Pre-bootstrap review (THE SoT)**: `<internal>/meta-harness/audits/2026-06-08-D11-berkin-wang-bootstrap-review.md`
+- **Autopilot prompt SoT**: `<internal>/meta-harness/audits/2026-06-08-D11-autopilot-prompt.txt`
+- **Launch SPEC SoT**: `<internal>/meta-harness/audits/2026-06-08-D11-launch-spec.md`
 - **Source brainstorm**: iter 9 영역 1 (alpha 후보) sub-agent verify 2026-06-08
 
 ## CRITICAL — Layer-distinct from DAOM (사용자 결정 2026-06-08)
@@ -40,7 +40,7 @@ DAOM = **signal generation step** (operator combinations on factor's raw signal 
 ## 4-layer governance (mandatory)
 
 ### (a) WRDS access — local dump path only (Rule 6)
-- `E:/wrds-data-courier/output/dump/` files only
+- `<wrds-dump>/output/dump/` files only
 - 사용 schemas: `crsp_a_stock.dsf_v2` 4.42 GB REAL (daily returns) + `comp_na_daily_all.funda` 295 MB REAL (Book/Earnings/Sales/CashFlow) + CRSP MSF/MSENAMES/MSEDELIST supporting
 
 ### (b) LLM call — portfolio-coordination only (Rule 6)
@@ -57,12 +57,12 @@ DAOM = **signal generation step** (operator combinations on factor's raw signal 
 
 ## Skills imported
 
-@D:/vscode/meta-harness/skills/karpathy-guidelines/SKILL.md
-@D:/vscode/meta-harness/skills/abandon-criteria/SKILL.md
-@D:/vscode/meta-harness/skills/drift-watchdog/SKILL.md
-@D:/vscode/meta-harness/skills/protected-long-task/SKILL.md
-@D:/vscode/meta-harness/skills/inter-repo-autonomy/SKILL.md
-@D:/vscode/meta-harness/skills/repo-autonomy-overnight/SKILL.md
+@<internal>/meta-harness/skills/karpathy-guidelines/SKILL.md
+@<internal>/meta-harness/skills/abandon-criteria/SKILL.md
+@<internal>/meta-harness/skills/drift-watchdog/SKILL.md
+@<internal>/meta-harness/skills/protected-long-task/SKILL.md
+@<internal>/meta-harness/skills/inter-repo-autonomy/SKILL.md
+@<internal>/meta-harness/skills/repo-autonomy-overnight/SKILL.md
 
 ## §0.4 Risks + Distinct value-add
 
@@ -87,12 +87,12 @@ D11 = classical equity factor + WRDS subscribed data + replication form. §1.5.1
 - `gh push` / `git push` 금지 (settings.json deny)
 
 ## Cross-reference
-- `D:/vscode/meta-harness/CLAUDE.md` — governance hub
-- `D:/vscode/meta-harness/docs/portfolio-research-rules.md` §1.5 + §1.5.8 LDS + §1.5.9 P8
-- `D:/vscode/meta-harness/templates/launch-bootstrap-protocol.md` Rules 1-12
-- `D:/vscode/meta-harness/templates/live-deployability-score-gate.md` P7
-- `D:/vscode/meta-harness/templates/anchor-methodology-faithfulness-gate.md` 6-item gate
-- `D:/vscode/meta-harness/audits/2026-06-08-D11-berkin-wang-bootstrap-review.md` SoT review
+- `<internal>/meta-harness/CLAUDE.md` — governance hub
+- `<internal>/meta-harness/docs/portfolio-research-rules.md` §1.5 + §1.5.8 LDS + §1.5.9 P8
+- `<internal>/meta-harness/templates/launch-bootstrap-protocol.md` Rules 1-12
+- `<internal>/meta-harness/templates/live-deployability-score-gate.md` P7
+- `<internal>/meta-harness/templates/anchor-methodology-faithfulness-gate.md` 6-item gate
+- `<internal>/meta-harness/audits/2026-06-08-D11-berkin-wang-bootstrap-review.md` SoT review
 - Layer-distinct sister: DAOM `derived_alpha_operator_methodology_xs` (signal generation layer)
 
 **End of CLAUDE.md (≤200 lines).**
